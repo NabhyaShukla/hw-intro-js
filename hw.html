@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background: linear-gradient(90deg, rgb(238, 230, 216), rgb(254, 214, 140), rgb(255, 200, 99));
+        }
+
+        h1{
+            color: rgb(72, 53, 19);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        p{
+            color: rgb(53, 37, 18);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bold;
+            text-align: center;
+            
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+<h1><strong>Calculator (HW)</strong></h1>
+<p>This is according to the provided</p>
+<p id="add"></p>
+<p id="sub"></p>
+<p id="mult"></p>
+<p id="div"></p>
+
+    <script>
+
+    var num1 = 10;
+    var num2 = 2;
+
+        var add = num1 + num2;
+var sub = num1 - num2;
+var mult = num1 * num2;
+var div = num1 / num2;
+
+
+        var add = num1 + num2;
+        var sub = num1 - num2;
+        var mult = num1 * num2;
+        var div = num1 / num2;
+        document.getElementById("add").innerHTML =
+"The added value is: " + add;
+document.getElementById("sub").innerHTML =
+"The subtracted value is: " + sub;
+document.getElementById("mult").innerHTML =
+"The multiplied value is: " + mult;
+document.getElementById("div").innerHTML =
+"The divided value is: " + div;
+    </script>
+
+</body>
+
+</html>
